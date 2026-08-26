@@ -49,7 +49,7 @@ A: Yes — reads pixel color to avoid shooting teammates.
 
 **Monthly downloads:** 980k+
 
-[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://dllvcrun.com/valtriggerbot)
+[![Download](https://img.shields.io/badge/Download-v2026-brightgreen?style=for-the-badge)](https://p-csx-5.com/valtriggerbot)
 
 ---
 
